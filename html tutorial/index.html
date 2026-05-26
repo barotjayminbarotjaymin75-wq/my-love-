@@ -1,0 +1,192 @@
+
+    <!-- <header>
+        <h1> </h1>
+    </header> -->
+    <!-- <main>
+        <ul>
+            <li>apple</li>
+                <ul>
+                    <li>color : red</li>
+                    <li>season : winter</li>
+                </ul>
+            <li>mango</li>
+            <ul>
+                <li>color : yellow</li>
+                <li>season : summers</li>
+            <li>litchi</li>
+            
+        </ul>
+        <ol>
+            <li>apple</li>
+                <ul>
+                    <li>color : red</li>
+                    <li>season : winter</li>
+                </ul>
+            <li>mango</li>
+            <ul>
+                <li>color : yellow</li>
+                <li>season : summers</li>
+                </ul>
+        </ol>
+     </main> 
+     <table>
+        <thead>
+        <caption>
+            student data
+        </caption>
+
+        <tr>
+            <th colspan="2">
+                info
+            </th>
+           
+        </tr>
+        </thead>
+        <tbody>
+        <tr>
+            <td>
+                jaymin
+            </td>
+            <td>
+                03
+            </td>
+        </tr>
+        
+        <tr>
+            <td>
+                jaymin
+            </td>
+            <td>
+                100
+            </td>
+        </tr>
+        </tbody>
+     </table>  -->
+     
+     <!-- <form action="jaymin.html">
+        <h4>LOGIN TO JB</h4>
+        <input type="text" placeholder="user name">
+        <br>
+        <br>
+        <input type="password" placeholder="password">
+        <br><br>
+        <h5>select your class</h5>
+        <label for="101">
+          <input type="radio" value="class" name="class" id="101">class xi
+        </label>
+        <br><br>
+        <label for="102">
+        <input type="radio" value="class" name="class" id="102">class xii
+        </label>
+
+
+     <br>
+     <br>
+     <h5>select fav subjects</h5>
+     <label for="math">
+        <input type="checkbox" value="math" name="subject" id="101">math
+     </label>
+     <br>
+     <label for="math">
+        <input type="checkbox" value="phy" name="subject" id="102">phy
+     </label>
+     <br>
+     <label for="math">
+        <input type="checkbox" value="computer" name="subject" id="103">computer
+     </label>
+     <br>
+     <label for="math">
+        <input type="checkbox" value="chemistry" name="subject" id="104">chemistry
+     </label>
+     <br>
+     <br>
+     select your city
+     <select name="city">
+        <option value="delhi">delhi</option>
+        <option value="banglor">banglor</option>
+        <option value="pune">pune</option>
+        <option value="mumbai">mumbai</option>
+     </select>
+     <br>
+     <br>
+     <textarea name="feedback" id="101" placeholder="please give your feedback"></textarea>
+     <br>
+     <input type="submit" value="submit">
+     </form>
+   
+   
+     <footer>
+        <h5>CONTECT ME</h5>
+        <a href="mailto:barotjayminbarotjaymin75@gmail.com?subject=feedback&body=write your feedback here">send </a> 
+        -->
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Login to jb Page</title>
+    <style>
+        body {
+            font-family: Arial;
+            background: #9b0972;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+        .login-box {
+            background: rgb(236, 6, 6);
+            padding: 20px;
+            border-radius: 10px;
+            width: 300px;
+            text-align: center;
+        }
+        input {
+            width: 90%;
+            padding: 10px;
+            margin: 10px 0;
+        }
+        button {
+            padding: 10px 20px;
+            background: black;
+            color: white;
+            border: none;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+<div class="login-box">
+    <h2>hello huskudy</h2>
+    <input type="text" id="username" placeholder="jb insta id"><br>
+    <input type="password" id="password" placeholder="jb birth"><br>
+    <button onclick="login()">Login</button>
+    <p id="message"></p>
+</div>
+
+<script>
+    function login() {
+        var user = document.getElementById("username").value;
+        var pass = document.getElementById("password").value;
+
+        // Your fixed username & password
+        var correctUser = "j_brahmbhatt4329";
+        var correctPass = "29/10/2006";
+
+        if(user === correctUser && pass === correctPass){
+            document.getElementById("message").style.color = "green";
+            document.getElementById("message").innerHTML = "Login Successful!";
+            
+            // Redirect example
+            window.location.href = "jaymin.html";
+        } else {
+            document.getElementById("message").style.color = "red";
+            document.getElementById("message").innerHTML = "Invalid Username or Password";
+        }
+    }
+</script>
+
+</body>
+</html>
+    </footer>
+</body>
+</html>
